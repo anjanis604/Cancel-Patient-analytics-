@@ -1,0 +1,6 @@
+KPI,Value
+total_patients,20000
+malignant_pct,0.0
+avg_tumor_size_mm,
+overall_survival_pct,50.33
+tumor_size_unit_handling,mm assumed

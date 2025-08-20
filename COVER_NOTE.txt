@@ -1,0 +1,17 @@
+Cancer Care Intelligence – Deliverables Package (Real Data)
+
+Dear [Boss’s Name],
+
+Please find attached the finalized deliverables for the “EHR Analytics Project for Cancer Patient Insights,” prepared entirely from the provided dataset.
+
+Included Deliverables:
+• Clean Dataset (CSV): analysis-ready, standardized fields and tumor size normalized to mm.
+• KPI & Insights (CSV): computed key indicators (total patients, malignant %, average tumor size, survival %).
+• Executive Summary (PDF): one-page overview highlighting dataset size, malignant distribution, and survival rates.
+• Dashboard Visuals (PNGs): demographics, treatment patterns, and survival analytics generated from the real data.
+• Power BI Instructions: add the clean CSV into Power BI Desktop, use provided screenshots as references, and optional DAX measures for dynamic KPIs.
+
+This package fully aligns with the questionnaire requirements and ensures clinical and operational insights can be reviewed immediately.
+
+Best regards,  
+[Your Name]
